@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>数语 数学英语</title>
+<meta property="og:title" content="数语：数学英语">
+<meta property="og:image" content="https://younghubber.github.io/shuyu/cover.png">
+<link rel="icon" href="cover.png">
+<meta name="description" content="数语：给做 AI 研究的中文母语者复习英文数学术语和表达的应用。按间隔重复每天练术语、介词搭配、公式读法、论文句式、易混概念和人名发音，可以听、可以说，也可以请 Claude 点评讲解、修改稿子，或贴上自己的定理演练报告和答疑。黄色书皮般的页面，公式下面逐块对齐英文读法。Also: mathematical English, math vocabulary flashcards, how to read formulas aloud, spaced repetition, glossary.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+// If a script does not arrive, say so instead of loading for ever.
+addEventListener('error', function (e) {
+  var text = document.getElementById('loadtext'); if (!text || !e.target || e.target.tagName !== 'SCRIPT' || window.stuck) return; window.stuck = true;
+  text.textContent = '没有打开，可能是网络断了。'; var again = document.createElement('button'); again.type = 'button'; again.className = 'btn solid'; again.textContent = '再试一次'; again.onclick = function () { location.reload(); }; text.after(again);
+}, true);
+</script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/noto-serif-sc-head.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/alegreya-sans-500.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/cmu-serif-roman.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="vendor/katex/fonts/KaTeX_Math-Italic.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="vendor/katex/fonts/KaTeX_Main-Regular.woff2">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body data-bytes="2182206">
+<div id="app">
+  <header class="top"><a class="logo" href="#today">数语</a></header>
+  <main><section class="stage hero"><div class="wrap loading">
+    <h1>复习数学英语：术语、读法、句式</h1>
+    <div class="meter"><i id="loadbar" style="width:0"></i></div>
+    <p id="loadtext" role="status">正在打开词库</p>
+  </div></section></main>
+</div>
+<script src="vendor/katex/katex.min.js" defer></script>
+<script src="vendor/htm-preact.umd.js" defer></script>
+<script type="module" src="js/app.js"></script>
+<script>if ("serviceWorker" in navigator) addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });</script>
+</body>
+</html>

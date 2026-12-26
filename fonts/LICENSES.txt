@@ -1,0 +1,4 @@
+Fonts in this folder are subsets of fonts published under the SIL Open Font License 1.1 (https://openfontlicense.org):
+CMU Serif (Computer Modern Unicode) - Copyright (c) Authors of original metafont fonts: Donald Ervin Knuth and others; Andrey V. Panov
+Alegreya Sans - Copyright The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+Noto Serif SC - Copyright Google LLC / Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
